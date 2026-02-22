@@ -1,0 +1,26 @@
+<div class="form-wrapper">
+    <div class="form-header">Editar Registro Cliente</div>
+    <div class="form-body">
+        <form (ngSubmit)="actualizar()">
+            <label>ID:</label>
+            <input type="text" name="id" [(ngModel)]="cliente.id" readonly />
+            <label>Nombre:</label>
+            <input type="text" name="nombre" [(ngModel)]="cliente.nombre" readonly />
+            <label>Apellido paterno:</label>
+            <input type="text" name="apepat" [(ngModel)]="cliente.apepat" readonly />
+            <label>Apellido materno:</label>
+            <input type="text" name="apemat" [(ngModel)]="cliente.apemat" readonly />
+            <label>Fecha de nacimiento:</label>
+            <input type="text" name="fechaNac" [(ngModel)]="cliente.fechaNac" readonly />
+            <label>Celular:</label>
+            <input type="text" name="celular" [(ngModel)]="cliente.celular" required />
+            <label>Correo:</label>
+            <input type="text" name="correo" [(ngModel)]="cliente.correo" required />
+            <label>NSS:</label>
+            <input type="text" name="nss" [(ngModel)]="cliente.nss" readonly />
+            <label>CURP:</label>
+            <input type="text" name="curp" [(ngModel)]="cliente.curp" readonly />
+            <button type="submit" class="btn-submit">Guardar Cambios</button>
+        </form>
+    </div>
+</div>

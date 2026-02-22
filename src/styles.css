@@ -1,0 +1,30 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f7f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background-color: #2e7d32;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar img {
+    height: 45px;
+}
+
+.navbar-title {
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 600;
+}

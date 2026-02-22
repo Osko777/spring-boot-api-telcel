@@ -1,0 +1,10 @@
+<div class="login-wrapper">
+    <div class="login-card">
+        <img src="logo.png" alt="Logo" />
+        <h2>Iniciar Sesión</h2>
+        <input [(ngModel)]="usuario" placeholder="Usuario" />
+        <input [(ngModel)]="password" type="password" placeholder="Contraseña" />
+        <button (click)="login()">Entrar</button>
+        <p class="error-msg">{{error}}</p>
+    </div>
+</div>

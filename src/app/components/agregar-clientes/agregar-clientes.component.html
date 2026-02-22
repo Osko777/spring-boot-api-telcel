@@ -1,0 +1,24 @@
+<div class="form-wrapper">
+    <div class="form-header">Agregar Nuevo Cliente</div>
+    <div class="form-body">
+        <form (ngSubmit)="guardar()">
+            <label>Nombre:</label>
+            <input type="text" name="nombre" [(ngModel)]="cliente.nombre" required />
+            <label>Apellido paterno:</label>
+            <input type="text" name="apepat" [(ngModel)]="cliente.apepat" required />
+            <label>Apellido materno:</label>
+            <input type="text" name="apemat" [(ngModel)]="cliente.apemat" required />
+            <label>Fecha de nacimiento:</label>
+            <input type="date" name="fechaNac" [(ngModel)]="cliente.fechaNac" required />
+            <label>Celular:</label>
+            <input type="text" name="celular" [(ngModel)]="cliente.celular" required />
+            <label>Correo:</label>
+            <input type="text" name="correo" [(ngModel)]="cliente.correo" required />
+            <label>NSS:</label>
+            <input type="text" name="nss" [(ngModel)]="cliente.nss" required />
+            <label>CURP:</label>
+            <input type="text" name="curp" [(ngModel)]="cliente.curp" required />
+            <button type="submit" class="btn-submit">Agregar Registro</button>
+        </form>
+    </div>
+</div>

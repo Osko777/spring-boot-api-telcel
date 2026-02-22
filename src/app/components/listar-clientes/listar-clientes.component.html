@@ -1,0 +1,40 @@
+<div class="page-header">Gestión de Clientes</div>
+<div class="toolbar">
+    <span style="color:#555">Total: <strong>{{clientes.length}}</strong> clientes</span>
+    <button class="btn-agregar" (click)="agregar()">+ Agregar Cliente</button>
+</div>
+<div class="table-wrapper">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Ap. Paterno</th>
+                <th>Ap. Materno</th>
+                <th>Edad</th>
+                <th>Celular</th>
+                <th>Correo</th>
+                <th>NSS</th>
+                <th>CURP</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let cliente of clientes">
+                <td>{{cliente.id}}</td>
+                <td>{{cliente.nombre}}</td>
+                <td>{{cliente.apepat}}</td>
+                <td>{{cliente.apemat}}</td>
+                <td><span class="badge-edad">{{cliente.edad}} años</span></td>
+                <td>{{cliente.celular}}</td>
+                <td>{{cliente.correo}}</td>
+                <td>{{cliente.nss}}</td>
+                <td>{{cliente.curp}}</td>
+                <td>
+                    <button class="btn-editar" (click)="editar(cliente.id)">✏️ Editar</button>
+                    <button class="btn-eliminar" (click)="eliminar(cliente.id)">🗑️ Eliminar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
